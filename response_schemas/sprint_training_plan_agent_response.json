@@ -1,0 +1,236 @@
+{
+  "agent_name": "Sprint Training Plan Agent",
+  "agent_id": "69a298213ce1cadc5d8c9935",
+  "description": "Analyzes athlete's personal attributes, sprint mechanics, strength profile, mobility ratings, recovery metrics, and nutrition inputs. Computes performance metrics (average speed, acceleration scores, stride parameters), strength-to-weight ratios, muscle imbalance profiles, and biomechanical analysis. Generates a comprehensive personalized weekly training plan covering sprint workouts, strength training, mobility routines, recovery protocols, and nutrition planning. Outputs clear priority recommendations based on identified deficits.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "computed_metrics": {
+      "average_speed": {
+        "value": "string",
+        "unit": "string",
+        "detail": "string"
+      },
+      "acceleration_score": {
+        "value": "string",
+        "rating": "string",
+        "detail": "string"
+      },
+      "stride_balance": {
+        "value": "string",
+        "status": "string",
+        "detail": "string"
+      },
+      "strength_ratio": {
+        "squat_ratio": "string",
+        "deadlift_ratio": "string",
+        "detail": "string"
+      }
+    },
+    "weekly_plan": {
+      "sprint_workouts": [
+        {
+          "day": "string",
+          "session_name": "string",
+          "warmup": "string",
+          "exercises": [
+            {
+              "name": "string",
+              "sets": "string",
+              "reps_or_distance": "string",
+              "rest": "string",
+              "intensity": "string",
+              "notes": "string"
+            }
+          ],
+          "cooldown": "string"
+        }
+      ],
+      "strength_training": [
+        {
+          "day": "string",
+          "session_name": "string",
+          "exercises": [
+            {
+              "name": "string",
+              "sets": "string",
+              "reps": "string",
+              "weight": "string",
+              "rest": "string",
+              "notes": "string"
+            }
+          ]
+        }
+      ],
+      "mobility_routines": [
+        {
+          "focus_area": "string",
+          "exercises": [
+            {
+              "name": "string",
+              "duration": "string",
+              "sets": "string",
+              "notes": "string"
+            }
+          ],
+          "frequency": "string"
+        }
+      ],
+      "recovery_protocols": [
+        {
+          "protocol": "string",
+          "timing": "string",
+          "duration": "string",
+          "notes": "string"
+        }
+      ],
+      "nutrition_plan": {
+        "daily_calories": "string",
+        "macro_split": "string",
+        "hydration": "string",
+        "meal_timing": [
+          {
+            "meal": "string",
+            "timing": "string",
+            "description": "string"
+          }
+        ],
+        "supplements": [
+          {
+            "name": "string",
+            "dosage": "string",
+            "timing": "string"
+          }
+        ]
+      }
+    },
+    "priority_recommendations": [
+      {
+        "priority": "string",
+        "severity": "string",
+        "action": "string",
+        "target": "string",
+        "rationale": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "computed_metrics": {
+      "average_speed": {
+        "value": "sample string",
+        "unit": "sample string",
+        "detail": "sample string"
+      },
+      "acceleration_score": {
+        "value": "sample string",
+        "rating": "sample string",
+        "detail": "sample string"
+      },
+      "stride_balance": {
+        "value": "sample string",
+        "status": "sample string",
+        "detail": "sample string"
+      },
+      "strength_ratio": {
+        "squat_ratio": "sample string",
+        "deadlift_ratio": "sample string",
+        "detail": "sample string"
+      }
+    },
+    "weekly_plan": {
+      "sprint_workouts": [
+        {
+          "day": "sample string",
+          "session_name": "sample string",
+          "warmup": "sample string",
+          "exercises": [
+            {
+              "name": "sample string",
+              "sets": "sample string",
+              "reps_or_distance": "sample string",
+              "rest": "sample string",
+              "intensity": "sample string",
+              "notes": "sample string"
+            }
+          ],
+          "cooldown": "sample string"
+        }
+      ],
+      "strength_training": [
+        {
+          "day": "sample string",
+          "session_name": "sample string",
+          "exercises": [
+            {
+              "name": "sample string",
+              "sets": "sample string",
+              "reps": "sample string",
+              "weight": "sample string",
+              "rest": "sample string",
+              "notes": "sample string"
+            }
+          ]
+        }
+      ],
+      "mobility_routines": [
+        {
+          "focus_area": "sample string",
+          "exercises": [
+            {
+              "name": "sample string",
+              "duration": "sample string",
+              "sets": "sample string",
+              "notes": "sample string"
+            }
+          ],
+          "frequency": "sample string"
+        }
+      ],
+      "recovery_protocols": [
+        {
+          "protocol": "sample string",
+          "timing": "sample string",
+          "duration": "sample string",
+          "notes": "sample string"
+        }
+      ],
+      "nutrition_plan": {
+        "daily_calories": "sample string",
+        "macro_split": "sample string",
+        "hydration": "sample string",
+        "meal_timing": [
+          {
+            "meal": "sample string",
+            "timing": "sample string",
+            "description": "sample string"
+          }
+        ],
+        "supplements": [
+          {
+            "name": "sample string",
+            "dosage": "sample string",
+            "timing": "sample string"
+          }
+        ]
+      }
+    },
+    "priority_recommendations": [
+      {
+        "priority": "sample string",
+        "severity": "sample string",
+        "action": "sample string",
+        "target": "sample string",
+        "rationale": "sample string"
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

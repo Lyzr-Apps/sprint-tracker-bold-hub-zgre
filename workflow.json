@@ -1,0 +1,35 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Athlete Data Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "sprint_agent",
+        "type": "Agent",
+        "label": "Sprint Training Plan Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a298213ce1cadc5d8c9935"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Training Plan Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "sprint_agent"
+      },
+      {
+        "source": "sprint_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

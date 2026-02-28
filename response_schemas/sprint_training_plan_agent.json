@@ -1,0 +1,228 @@
+{
+  "agent_name": "Sprint Training Plan Agent",
+  "agent_id": "69a298213ce1cadc5d8c9935",
+  "description": "Analyzes athlete's personal attributes, sprint mechanics, strength profile, mobility ratings, recovery metrics, and nutrition inputs. Computes performance metrics (average speed, acceleration scores, stride parameters), strength-to-weight ratios, muscle imbalance profiles, and biomechanical analysis. Generates a comprehensive personalized weekly training plan covering sprint workouts, strength training, mobility routines, recovery protocols, and nutrition planning. Outputs clear priority recommendations based on identified deficits.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "computed_metrics": {
+      "average_speed": {
+        "value": "string",
+        "unit": "string",
+        "detail": "string"
+      },
+      "acceleration_score": {
+        "value": "string",
+        "rating": "string",
+        "detail": "string"
+      },
+      "stride_balance": {
+        "value": "string",
+        "status": "string",
+        "detail": "string"
+      },
+      "strength_ratio": {
+        "squat_ratio": "string",
+        "deadlift_ratio": "string",
+        "detail": "string"
+      }
+    },
+    "weekly_plan": {
+      "sprint_workouts": [
+        {
+          "day": "string",
+          "session_name": "string",
+          "warmup": "string",
+          "exercises": [
+            {
+              "name": "string",
+              "sets": "string",
+              "reps_or_distance": "string",
+              "rest": "string",
+              "intensity": "string",
+              "notes": "string"
+            }
+          ],
+          "cooldown": "string"
+        }
+      ],
+      "strength_training": [
+        {
+          "day": "string",
+          "session_name": "string",
+          "exercises": [
+            {
+              "name": "string",
+              "sets": "string",
+              "reps": "string",
+              "weight": "string",
+              "rest": "string",
+              "notes": "string"
+            }
+          ]
+        }
+      ],
+      "mobility_routines": [
+        {
+          "focus_area": "string",
+          "exercises": [
+            {
+              "name": "string",
+              "duration": "string",
+              "sets": "string",
+              "notes": "string"
+            }
+          ],
+          "frequency": "string"
+        }
+      ],
+      "recovery_protocols": [
+        {
+          "protocol": "string",
+          "timing": "string",
+          "duration": "string",
+          "notes": "string"
+        }
+      ],
+      "nutrition_plan": {
+        "daily_calories": "string",
+        "macro_split": "string",
+        "hydration": "string",
+        "meal_timing": [
+          {
+            "meal": "string",
+            "timing": "string",
+            "description": "string"
+          }
+        ],
+        "supplements": [
+          {
+            "name": "string",
+            "dosage": "string",
+            "timing": "string"
+          }
+        ]
+      }
+    },
+    "priority_recommendations": [
+      {
+        "priority": "string",
+        "severity": "string",
+        "action": "string",
+        "target": "string",
+        "rationale": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "computed_metrics": {
+      "average_speed": {
+        "value": "9.52",
+        "unit": "m/s",
+        "detail": "Average speed across 100m sprint in 10.50s"
+      },
+      "acceleration_score": {
+        "value": "7.8",
+        "rating": "Good",
+        "detail": "10m split of 1.82s relative to 75kg body weight"
+      },
+      "stride_balance": {
+        "value": "4.3 strides/sec",
+        "status": "Optimal",
+        "detail": "Stride frequency matches optimal range for 183cm height"
+      },
+      "strength_ratio": {
+        "squat_ratio": "2.0x BW",
+        "deadlift_ratio": "2.3x BW",
+        "detail": "Strong posterior chain dominance, good sprint power base"
+      }
+    },
+    "weekly_plan": {
+      "sprint_workouts": [
+        {
+          "day": "Monday",
+          "session_name": "Acceleration Development",
+          "warmup": "15 min dynamic warm-up: A-skips, B-skips, high knees, butt kicks, leg swings",
+          "exercises": [
+            {
+              "name": "Block Starts",
+              "sets": "6",
+              "reps_or_distance": "30m",
+              "rest": "3 min",
+              "intensity": "95%",
+              "notes": "Focus on drive phase, 45-degree body angle"
+            }
+          ],
+          "cooldown": "10 min light jog + static stretching"
+        }
+      ],
+      "strength_training": [
+        {
+          "day": "Tuesday",
+          "session_name": "Lower Body Power",
+          "exercises": [
+            {
+              "name": "Back Squat",
+              "sets": "4",
+              "reps": "5",
+              "weight": "80% 1RM (120kg)",
+              "rest": "3 min",
+              "notes": "Full depth, explosive concentric"
+            }
+          ]
+        }
+      ],
+      "mobility_routines": [
+        {
+          "focus_area": "Hip Flexor Complex",
+          "exercises": [
+            {
+              "name": "Half-Kneeling Hip Flexor Stretch",
+              "duration": "60 sec per side",
+              "sets": "3",
+              "notes": "Posterior pelvic tilt, squeeze glute of trailing leg"
+            }
+          ],
+          "frequency": "Daily"
+        }
+      ],
+      "recovery_protocols": [
+        {
+          "protocol": "Cold Water Immersion",
+          "timing": "Post-sprint sessions (within 30 min)",
+          "duration": "10 min at 10-12C",
+          "notes": "Reduces inflammation and DOMS"
+        }
+      ],
+      "nutrition_plan": {
+        "daily_calories": "3200 kcal",
+        "macro_split": "40% carbs (320g), 30% protein (240g), 30% fat (107g)",
+        "hydration": "3.5L water daily, electrolytes during training",
+        "meal_timing": [
+          {
+            "meal": "Pre-Training",
+            "timing": "90 min before session",
+            "description": "Oats with banana, honey, and whey protein (60g carbs, 30g protein)"
+          }
+        ],
+        "supplements": [
+          {
+            "name": "Creatine Monohydrate",
+            "dosage": "5g",
+            "timing": "Post-workout with meal"
+          }
+        ]
+      }
+    },
+    "priority_recommendations": [
+      {
+        "priority": "1 - Improve Ankle Mobility",
+        "severity": "High",
+        "action": "Daily ankle mobility drills (ankle circles, wall ankle stretches, banded dorsiflexion)",
+        "target": "Increase dorsiflexion ROM from 8/10 to 10/10 within 6 weeks",
+        "rationale": "Limited ankle mobility restricts force application during push-off phase"
+      }
+    ]
+  }
+}
